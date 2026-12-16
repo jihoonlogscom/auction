@@ -699,17 +699,17 @@
       "appraisal": 330000000,
       "min_bid": 35434000,
       "fail_rounds": 11,
-      "market_price": 330000000,
+      "market_price": 321600000,
       "recommended_bid": 74317250,
       "predicted_win_prob": 0.9104,
       "predicted_ratio_mean": 6.4,
       "predicted_ratio_std": 12.0,
       "expected_bidders": 1.0,
-      "predicted_net_profit": 79383995,
-      "predicted_roi": 0.8563,
-      "liquidity": 58,
+      "predicted_net_profit": 76542275,
+      "predicted_roi": 0.8257,
+      "liquidity": 50,
       "rights_level": "낮음",
-      "score": 72
+      "score": 67
     }
   },
   "서울중앙지방법원_2023타경113350_1": {
@@ -4395,7 +4395,7 @@
   "평택지원_2025타경680_1": {
     "first_seen": "2026-09-23",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 평택시",
       "type": "오피스텔",
@@ -11900,17 +11900,17 @@
       "appraisal": 300000000,
       "min_bid": 240000000,
       "fail_rounds": 2,
-      "market_price": 300000000,
+      "market_price": 157500000,
       "recommended_bid": 240000000,
-      "predicted_win_prob": 0.9191,
-      "predicted_ratio_mean": 63.2,
+      "predicted_win_prob": 0.9338,
+      "predicted_ratio_mean": 61.9,
       "predicted_ratio_std": 12.0,
-      "expected_bidders": 3.0,
-      "predicted_net_profit": 11452880,
-      "predicted_roi": 0.045,
-      "liquidity": 58,
+      "expected_bidders": 2.1,
+      "predicted_net_profit": -112955500,
+      "predicted_roi": -0.4441,
+      "liquidity": 50,
       "rights_level": "낮음",
-      "score": 53
+      "score": 20
     }
   },
   "서울남부지방법원_2026타경5401_1": {
@@ -20633,7 +20633,7 @@
   "수원지방법원_2025타경57105_1": {
     "first_seen": "2026-09-23",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-16",
       "region": "경기 화성시",
       "type": "오피스텔",
@@ -22220,7 +22220,7 @@
   "평택지원_2025타경853_1": {
     "first_seen": "2026-09-23",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 평택시",
       "type": "오피스텔",
@@ -22795,7 +22795,7 @@
   "안양지원_2024타경107185_1": {
     "first_seen": "2026-09-23",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 군포시",
       "type": "오피스텔",
@@ -23347,7 +23347,7 @@
   "안양지원_2025타경101548_1": {
     "first_seen": "2026-09-23",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 의왕시",
       "type": "아파트",
@@ -23837,17 +23837,17 @@
       "appraisal": 920000000,
       "min_bid": 736000000,
       "fail_rounds": 2,
-      "market_price": 920000000,
+      "market_price": 330000000,
       "recommended_bid": 736000000,
-      "predicted_win_prob": 0.8797,
-      "predicted_ratio_mean": 68.3,
+      "predicted_win_prob": 0.9086,
+      "predicted_ratio_mean": 66.7,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 3.8,
-      "predicted_net_profit": 38989353,
-      "predicted_roi": 0.0509,
-      "liquidity": 63,
+      "expected_bidders": 2.6,
+      "predicted_net_profit": -477228373,
+      "predicted_roi": -0.6234,
+      "liquidity": 53,
       "rights_level": "낮음",
-      "score": 56
+      "score": 20
     }
   },
   "서울중앙지방법원_2025타경103308_1": {
@@ -27119,7 +27119,7 @@
   "평택지원_2025타경42599_1": {
     "first_seen": "2026-09-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-21",
       "region": "경기 평택시",
       "type": "오피스텔",
@@ -28016,24 +28016,24 @@
   "서울중앙지방법원_2025타경2485_1": {
     "first_seen": "2026-09-30",
     "last": {
-      "snapshot_date": "2026-11-24",
-      "sale_date": "2026-11-24",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 서초구",
       "type": "아파트",
       "appraisal": 2210000000,
-      "min_bid": 2210000000,
-      "fail_rounds": 1,
+      "min_bid": 1768000000,
+      "fail_rounds": 2,
       "market_price": 2210000000,
-      "recommended_bid": 2210000000,
-      "predicted_win_prob": 0.9595,
-      "predicted_ratio_mean": 82.5,
+      "recommended_bid": 1768000000,
+      "predicted_win_prob": 0.6801,
+      "predicted_ratio_mean": 75.3,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 5.4,
-      "predicted_net_profit": -246424000,
-      "predicted_roi": -0.1057,
+      "expected_bidders": 4.5,
+      "predicted_net_profit": 80919640,
+      "predicted_roi": 0.0432,
       "liquidity": 72,
       "rights_level": "낮음",
-      "score": 20
+      "score": 59
     }
   },
   "서울중앙지방법원_2025타경2768_1": {
@@ -28085,31 +28085,31 @@
   "서울중앙지방법원_2025타경3624_1": {
     "first_seen": "2026-09-30",
     "last": {
-      "snapshot_date": "2026-11-24",
-      "sale_date": "2026-11-24",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 서초구",
       "type": "오피스텔",
       "appraisal": 706000000,
-      "min_bid": 706000000,
-      "fail_rounds": 1,
+      "min_bid": 564800000,
+      "fail_rounds": 2,
       "market_price": 706000000,
-      "recommended_bid": 706000000,
-      "predicted_win_prob": 0.9937,
-      "predicted_ratio_mean": 70.0,
+      "recommended_bid": 564800000,
+      "predicted_win_prob": 0.9191,
+      "predicted_ratio_mean": 63.2,
       "predicted_ratio_std": 12.0,
-      "expected_bidders": 3.6,
-      "predicted_net_profit": -62463973,
-      "predicted_roi": -0.086,
+      "expected_bidders": 3.0,
+      "predicted_net_profit": 33214648,
+      "predicted_roi": 0.0575,
       "liquidity": 54,
       "rights_level": "낮음",
-      "score": 20
+      "score": 52
     }
   },
   "서울중앙지방법원_2025타경103169_1": {
     "first_seen": "2026-09-30",
     "last": {
-      "snapshot_date": "2026-10-01",
-      "sale_date": "2026-10-20",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 서초구",
       "type": "오피스텔",
       "appraisal": 1408200000,
@@ -28131,8 +28131,8 @@
   "서울중앙지방법원_2025타경103169_2": {
     "first_seen": "2026-09-30",
     "last": {
-      "snapshot_date": "2026-10-01",
-      "sale_date": "2026-10-20",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 서초구",
       "type": "오피스텔",
       "appraisal": 1650000000,
@@ -30868,7 +30868,7 @@
   "평택지원_2025타경939_1": {
     "first_seen": "2026-09-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-21",
       "region": "경기 평택시",
       "type": "오피스텔",
@@ -31657,17 +31657,17 @@
       "appraisal": 940000000,
       "min_bid": 940000000,
       "fail_rounds": 0,
-      "market_price": 940000000,
+      "market_price": 1142500000,
       "recommended_bid": 940000000,
-      "predicted_win_prob": 0.8467,
-      "predicted_ratio_mean": 89.8,
+      "predicted_win_prob": 0.8049,
+      "predicted_ratio_mean": 91.4,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -115872000,
-      "predicted_roi": -0.1158,
-      "liquidity": 76,
+      "expected_bidders": 7.4,
+      "predicted_net_profit": 30759270,
+      "predicted_roi": 0.0307,
+      "liquidity": 86,
       "rights_level": "낮음",
-      "score": 20
+      "score": 66
     }
   },
   "서울중앙지방법원_2025타경1383_1": {
@@ -32156,7 +32156,7 @@
   "수원지방법원_2025타경54825_1": {
     "first_seen": "2026-10-02",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-18",
       "region": "경기 수원시",
       "type": "오피스텔",
@@ -32271,7 +32271,7 @@
   "수원지방법원_2025타경54264_1": {
     "first_seen": "2026-10-02",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 오산시",
       "type": "오피스텔",
@@ -34640,7 +34640,7 @@
   "수원지방법원_2025타경1489_1": {
     "first_seen": "2026-10-02",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-18",
       "region": "경기 수원시",
       "type": "오피스텔",
@@ -34739,15 +34739,15 @@
       "appraisal": 428000000,
       "min_bid": 428000000,
       "fail_rounds": 1,
-      "market_price": 428000000,
+      "market_price": 392640000,
       "recommended_bid": 428000000,
-      "predicted_win_prob": 0.9662,
-      "predicted_ratio_mean": 83.5,
+      "predicted_win_prob": 0.9705,
+      "predicted_ratio_mean": 83.0,
       "predicted_ratio_std": 9.0,
-      "expected_bidders": 5.4,
-      "predicted_net_profit": -51528000,
-      "predicted_roi": -0.1138,
-      "liquidity": 80,
+      "expected_bidders": 5.0,
+      "predicted_net_profit": -86711200,
+      "predicted_roi": -0.1915,
+      "liquidity": 77,
       "rights_level": "낮음",
       "score": 20
     }
@@ -34854,17 +34854,17 @@
       "appraisal": 388000000,
       "min_bid": 93158000,
       "fail_rounds": 5,
-      "market_price": 388000000,
-      "recommended_bid": 208380066,
-      "predicted_win_prob": 0.8193,
-      "predicted_ratio_mean": 42.8,
+      "market_price": 81600000,
+      "recommended_bid": 93158000,
+      "predicted_win_prob": 0.0627,
+      "predicted_ratio_mean": 42.4,
       "predicted_ratio_std": 12.0,
-      "expected_bidders": 1.3,
-      "predicted_net_profit": 53692695,
-      "predicted_roi": 0.2449,
-      "liquidity": 54,
+      "expected_bidders": 1.0,
+      "predicted_net_profit": -29550638,
+      "predicted_roi": -0.2875,
+      "liquidity": 52,
       "rights_level": "낮음",
-      "score": 65
+      "score": 20
     }
   },
   "수원지방법원_2025타경55945_2": {
@@ -34893,7 +34893,7 @@
   "수원지방법원_2025타경56218_1": {
     "first_seen": "2026-10-02",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-18",
       "region": "경기 수원시",
       "type": "오피스텔",
@@ -35008,7 +35008,7 @@
   "수원지방법원_2025타경56889_1": {
     "first_seen": "2026-10-02",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-18",
       "region": "경기 용인시",
       "type": "오피스텔",
@@ -35376,7 +35376,7 @@
   "수원지방법원_2025타경56987_1": {
     "first_seen": "2026-10-03",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-23",
       "region": "경기 수원시",
       "type": "아파트",
@@ -35468,7 +35468,7 @@
   "수원지방법원_2025타경57392_1": {
     "first_seen": "2026-10-03",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-23",
       "region": "경기 수원시",
       "type": "아파트",
@@ -41547,17 +41547,17 @@
       "appraisal": 472000000,
       "min_bid": 330400000,
       "fail_rounds": 2,
-      "market_price": 472000000,
-      "recommended_bid": 345543333,
-      "predicted_win_prob": 0.4164,
-      "predicted_ratio_mean": 75.3,
+      "market_price": 385600000,
+      "recommended_bid": 330400000,
+      "predicted_win_prob": 0.3327,
+      "predicted_ratio_mean": 74.3,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 4.5,
-      "predicted_net_profit": 29502977,
-      "predicted_roi": 0.0804,
-      "liquidity": 80,
+      "expected_bidders": 3.8,
+      "predicted_net_profit": 5736664,
+      "predicted_roi": 0.0163,
+      "liquidity": 70,
       "rights_level": "낮음",
-      "score": 64
+      "score": 50
     }
   },
   "부천지원_2026타경87_1": {
@@ -50540,15 +50540,15 @@
       "appraisal": 337000000,
       "min_bid": 337000000,
       "fail_rounds": 1,
-      "market_price": 337000000,
+      "market_price": 258000000,
       "recommended_bid": 337000000,
-      "predicted_win_prob": 0.9937,
-      "predicted_ratio_mean": 70.0,
+      "predicted_win_prob": 0.9951,
+      "predicted_ratio_mean": 69.0,
       "predicted_ratio_std": 12.0,
-      "expected_bidders": 3.6,
-      "predicted_net_profit": -43912000,
-      "predicted_roi": -0.1223,
-      "liquidity": 58,
+      "expected_bidders": 2.9,
+      "predicted_net_profit": -122517000,
+      "predicted_roi": -0.3412,
+      "liquidity": 50,
       "rights_level": "낮음",
       "score": 20
     }
@@ -52465,24 +52465,24 @@
   "평택지원_2024타경55151_1": {
     "first_seen": "2026-10-21",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 평택시",
       "type": "아파트",
       "appraisal": 812000000,
       "min_bid": 568400000,
       "fail_rounds": 2,
-      "market_price": 925000000,
-      "recommended_bid": 663133333,
-      "predicted_win_prob": 0.7119,
-      "predicted_ratio_mean": 76.1,
+      "market_price": 900000000,
+      "recommended_bid": 656028333,
+      "predicted_win_prob": 0.6873,
+      "predicted_ratio_mean": 75.9,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 5.1,
-      "predicted_net_profit": 65389836,
-      "predicted_roi": 0.0939,
+      "expected_bidders": 4.9,
+      "predicted_net_profit": 59627626,
+      "predicted_roi": 0.0866,
       "liquidity": 90,
       "rights_level": "낮음",
-      "score": 74
+      "score": 73
     }
   },
   "서울남부지방법원_2026타경23_1": {
@@ -52518,15 +52518,15 @@
       "appraisal": 380000000,
       "min_bid": 380000000,
       "fail_rounds": 1,
-      "market_price": 560000000,
+      "market_price": 550000000,
       "recommended_bid": 380000000,
-      "predicted_win_prob": 0.9247,
-      "predicted_ratio_mean": 85.6,
+      "predicted_win_prob": 0.9271,
+      "predicted_ratio_mean": 85.5,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 7.6,
-      "predicted_net_profit": 47448000,
-      "predicted_roi": 0.1186,
-      "liquidity": 70,
+      "expected_bidders": 7.5,
+      "predicted_net_profit": 44065000,
+      "predicted_roi": 0.1101,
+      "liquidity": 72,
       "rights_level": "낮음",
       "score": 66
     }
@@ -54680,14 +54680,14 @@
       "appraisal": 322000000,
       "min_bid": 322000000,
       "fail_rounds": 1,
-      "market_price": 322000000,
+      "market_price": 345600000,
       "recommended_bid": 322000000,
-      "predicted_win_prob": 0.9595,
-      "predicted_ratio_mean": 82.5,
+      "predicted_win_prob": 0.9552,
+      "predicted_ratio_mean": 83.0,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 5.4,
-      "predicted_net_profit": -39692000,
-      "predicted_roi": -0.1165,
+      "expected_bidders": 5.7,
+      "predicted_net_profit": -16210000,
+      "predicted_roi": -0.0476,
       "liquidity": 80,
       "rights_level": "낮음",
       "score": 20
@@ -54811,7 +54811,7 @@
   "평택지원_2025타경43199_1": {
     "first_seen": "2026-10-21",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 평택시",
       "type": "오피스텔",
@@ -54834,7 +54834,7 @@
   "평택지원_2025타경43262_1": {
     "first_seen": "2026-10-21",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 안성시",
       "type": "아파트",
@@ -54880,7 +54880,7 @@
   "평택지원_2026타경50164_1": {
     "first_seen": "2026-10-21",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 평택시",
       "type": "아파트",
@@ -58951,7 +58951,7 @@
   "수원지방법원_2025타경56650_1": {
     "first_seen": "2026-10-28",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-16",
       "region": "경기 화성시",
       "type": "아파트",
@@ -58974,7 +58974,7 @@
   "수원지방법원_2025타경57404_1": {
     "first_seen": "2026-10-28",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-16",
       "region": "경기 오산시",
       "type": "아파트",
@@ -59365,7 +59365,7 @@
   "안양지원_2025타경101671_1": {
     "first_seen": "2026-10-28",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 안양시",
       "type": "오피스텔",
@@ -59388,7 +59388,7 @@
   "안양지원_2025타경101682_1": {
     "first_seen": "2026-10-28",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 안양시",
       "type": "오피스텔",
@@ -59411,7 +59411,7 @@
   "안양지원_2025타경101708_1": {
     "first_seen": "2026-10-28",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 군포시",
       "type": "오피스텔",
@@ -60584,21 +60584,21 @@
   "수원지방법원_2026타경50666_1": {
     "first_seen": "2026-10-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 수원시",
       "type": "아파트",
       "appraisal": 421000000,
       "min_bid": 421000000,
       "fail_rounds": 1,
-      "market_price": 454080000,
+      "market_price": 459840000,
       "recommended_bid": 421000000,
-      "predicted_win_prob": 0.9617,
+      "predicted_win_prob": 0.9609,
       "predicted_ratio_mean": 84.1,
       "predicted_ratio_std": 9.0,
       "expected_bidders": 5.8,
-      "predicted_net_profit": -18131400,
-      "predicted_roi": -0.0407,
+      "predicted_net_profit": -12400200,
+      "predicted_roi": -0.0278,
       "liquidity": 90,
       "rights_level": "낮음",
       "score": 20
@@ -60768,7 +60768,7 @@
   "수원지방법원_2025타경57539_1": {
     "first_seen": "2026-10-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-21",
       "region": "경기 화성시",
       "type": "아파트",
@@ -60791,7 +60791,7 @@
   "수원지방법원_2026타경128_1": {
     "first_seen": "2026-10-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 수원시",
       "type": "오피스텔",
@@ -60814,7 +60814,7 @@
   "수원지방법원_2026타경178_1": {
     "first_seen": "2026-10-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 화성시",
       "type": "오피스텔",
@@ -60837,7 +60837,7 @@
   "수원지방법원_2026타경294_1": {
     "first_seen": "2026-10-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 용인시",
       "type": "오피스텔",
@@ -60860,7 +60860,7 @@
   "수원지방법원_2026타경325_1": {
     "first_seen": "2026-10-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 화성시",
       "type": "아파트",
@@ -60883,7 +60883,7 @@
   "수원지방법원_2026타경350_1": {
     "first_seen": "2026-10-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 화성시",
       "type": "오피스텔",
@@ -60906,7 +60906,7 @@
   "수원지방법원_2026타경350_2": {
     "first_seen": "2026-10-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 화성시",
       "type": "오피스텔",
@@ -60952,7 +60952,7 @@
   "수원지방법원_2026타경50540_1": {
     "first_seen": "2026-10-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 화성시",
       "type": "오피스텔",
@@ -60975,7 +60975,7 @@
   "수원지방법원_2026타경50850_1": {
     "first_seen": "2026-10-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 수원시",
       "type": "아파트",
@@ -60998,7 +60998,7 @@
   "수원지방법원_2026타경51009_1": {
     "first_seen": "2026-10-30",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 용인시",
       "type": "아파트",
@@ -61251,7 +61251,7 @@
   "수원지방법원_2025타경54287_1": {
     "first_seen": "2026-10-31",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-18",
       "region": "경기 화성시",
       "type": "오피스텔",
@@ -61626,15 +61626,15 @@
       "appraisal": 618000000,
       "min_bid": 618000000,
       "fail_rounds": 1,
-      "market_price": 545000000,
+      "market_price": 573000000,
       "recommended_bid": 618000000,
-      "predicted_win_prob": 0.9658,
-      "predicted_ratio_mean": 81.8,
+      "predicted_win_prob": 0.9635,
+      "predicted_ratio_mean": 82.1,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 4.8,
-      "predicted_net_profit": -137526760,
-      "predicted_roi": -0.213,
-      "liquidity": 68,
+      "expected_bidders": 5.1,
+      "predicted_net_profit": -109666760,
+      "predicted_roi": -0.1699,
+      "liquidity": 72,
       "rights_level": "낮음",
       "score": 20
     }
@@ -61764,15 +61764,15 @@
       "appraisal": 558000000,
       "min_bid": 558000000,
       "fail_rounds": 1,
-      "market_price": 522500000,
+      "market_price": 534000000,
       "recommended_bid": 558000000,
-      "predicted_win_prob": 0.963,
-      "predicted_ratio_mean": 82.1,
+      "predicted_win_prob": 0.9619,
+      "predicted_ratio_mean": 82.3,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 5.1,
-      "predicted_net_profit": -95442500,
-      "predicted_roi": -0.1634,
-      "liquidity": 70,
+      "expected_bidders": 5.2,
+      "predicted_net_profit": -84000000,
+      "predicted_roi": -0.1438,
+      "liquidity": 90,
       "rights_level": "낮음",
       "score": 20
     }
@@ -62102,7 +62102,7 @@
   "수원지방법원_2025타경1615_1": {
     "first_seen": "2026-10-31",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-18",
       "region": "경기 수원시",
       "type": "오피스텔",
@@ -62293,15 +62293,15 @@
       "appraisal": 440000000,
       "min_bid": 440000000,
       "fail_rounds": 1,
-      "market_price": 153600000,
+      "market_price": 163200000,
       "recommended_bid": 440000000,
       "predicted_win_prob": 0.9988,
       "predicted_ratio_mean": 66.5,
       "predicted_ratio_std": 11.0,
       "expected_bidders": 2.5,
-      "predicted_net_profit": -331638000,
-      "predicted_roi": -0.7223,
-      "liquidity": 50,
+      "predicted_net_profit": -322086000,
+      "predicted_roi": -0.7015,
+      "liquidity": 53,
       "rights_level": "낮음",
       "score": 20
     }
@@ -62332,7 +62332,7 @@
   "수원지방법원_2025타경57254_1": {
     "first_seen": "2026-10-31",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-18",
       "region": "경기 화성시",
       "type": "오피스텔",
@@ -63022,24 +63022,24 @@
   "서울중앙지방법원_2025타경102363_2": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-11-24",
-      "sale_date": "2026-11-24",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 동작구",
       "type": "오피스텔",
       "appraisal": 753000000,
       "min_bid": 308428000,
-      "fail_rounds": 4,
+      "fail_rounds": 5,
       "market_price": 753000000,
-      "recommended_bid": 449076083,
-      "predicted_win_prob": 0.7992,
-      "predicted_ratio_mean": 49.6,
+      "recommended_bid": 408890916,
+      "predicted_win_prob": 0.832,
+      "predicted_ratio_mean": 42.8,
       "predicted_ratio_std": 12.0,
-      "expected_bidders": 1.8,
-      "predicted_net_profit": 89834874,
-      "predicted_roi": 0.1936,
+      "expected_bidders": 1.3,
+      "predicted_net_profit": 104331271,
+      "predicted_roi": 0.2464,
       "liquidity": 54,
       "rights_level": "낮음",
-      "score": 61
+      "score": 65
     }
   },
   "인천지방법원_2024타경567436_1": {
@@ -63091,24 +63091,24 @@
   "서울중앙지방법원_2025타경102363_1": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-11-24",
-      "sale_date": "2026-11-24",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 동작구",
       "type": "오피스텔",
       "appraisal": 591000000,
       "min_bid": 242073000,
-      "fail_rounds": 4,
+      "fail_rounds": 5,
       "market_price": 591000000,
-      "recommended_bid": 346154175,
-      "predicted_win_prob": 0.7733,
-      "predicted_ratio_mean": 49.6,
+      "recommended_bid": 314614425,
+      "predicted_win_prob": 0.8087,
+      "predicted_ratio_mean": 42.8,
       "predicted_ratio_std": 12.0,
-      "expected_bidders": 1.8,
-      "predicted_net_profit": 67043258,
-      "predicted_roi": 0.1787,
+      "expected_bidders": 1.3,
+      "predicted_net_profit": 78442354,
+      "predicted_roi": 0.2286,
       "liquidity": 54,
       "rights_level": "낮음",
-      "score": 60
+      "score": 64
     }
   },
   "수원지방법원_2025타경55020_1": {
@@ -63229,65 +63229,65 @@
   "서울중앙지방법원_2025타경102527_1": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-11-24",
-      "sale_date": "2026-11-24",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 강남구",
       "type": "오피스텔",
       "appraisal": 1180000000,
-      "min_bid": 1180000000,
-      "fail_rounds": 1,
+      "min_bid": 944000000,
+      "fail_rounds": 2,
       "market_price": 1180000000,
-      "recommended_bid": 1180000000,
-      "predicted_win_prob": 0.9933,
-      "predicted_ratio_mean": 75.3,
+      "recommended_bid": 944000000,
+      "predicted_win_prob": 0.8797,
+      "predicted_ratio_mean": 68.3,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 4.5,
-      "predicted_net_profit": -145938000,
-      "predicted_roi": -0.116,
+      "expected_bidders": 3.8,
+      "predicted_net_profit": 39091480,
+      "predicted_roi": 0.0386,
       "liquidity": 59,
       "rights_level": "낮음",
-      "score": 20
+      "score": 53
     }
   },
   "서울중앙지방법원_2025타경102527_2": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-11-24",
-      "sale_date": "2026-11-24",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 강남구",
       "type": "오피스텔",
       "appraisal": 1400000000,
-      "min_bid": 1400000000,
-      "fail_rounds": 1,
+      "min_bid": 1120000000,
+      "fail_rounds": 2,
       "market_price": 1400000000,
-      "recommended_bid": 1400000000,
-      "predicted_win_prob": 0.9933,
-      "predicted_ratio_mean": 75.3,
+      "recommended_bid": 1120000000,
+      "predicted_win_prob": 0.8797,
+      "predicted_ratio_mean": 68.3,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 4.5,
-      "predicted_net_profit": -171922000,
-      "predicted_roi": -0.1153,
+      "expected_bidders": 3.8,
+      "predicted_net_profit": 46488520,
+      "predicted_roi": 0.0387,
       "liquidity": 59,
       "rights_level": "낮음",
-      "score": 20
+      "score": 53
     }
   },
   "서울중앙지방법원_2025타경104255_1": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-11-24",
-      "sale_date": "2026-11-24",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 강남구",
       "type": "아파트",
       "appraisal": 1970000000,
       "min_bid": 1970000000,
-      "fail_rounds": 0,
+      "fail_rounds": 1,
       "market_price": 1970000000,
       "recommended_bid": 1970000000,
-      "predicted_win_prob": 0.5474,
-      "predicted_ratio_mean": 99.2,
+      "predicted_win_prob": 0.8924,
+      "predicted_ratio_mean": 91.3,
       "predicted_ratio_std": 7.0,
-      "expected_bidders": 9.4,
+      "expected_bidders": 8.1,
       "predicted_net_profit": -191594000,
       "predicted_roi": -0.0935,
       "liquidity": 91,
@@ -63298,22 +63298,22 @@
   "서울중앙지방법원_2025타경104285_1": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-11-24",
-      "sale_date": "2026-11-24",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 강남구",
       "type": "아파트",
       "appraisal": 2660000000,
       "min_bid": 2660000000,
-      "fail_rounds": 0,
-      "market_price": 1615000000,
+      "fail_rounds": 1,
+      "market_price": 1500000000,
       "recommended_bid": 2660000000,
-      "predicted_win_prob": 0.7536,
-      "predicted_ratio_mean": 95.2,
+      "predicted_win_prob": 0.9579,
+      "predicted_ratio_mean": 87.9,
       "predicted_ratio_std": 7.0,
-      "expected_bidders": 6.6,
-      "predicted_net_profit": -1286963000,
-      "predicted_roi": -0.4667,
-      "liquidity": 70,
+      "expected_bidders": 5.7,
+      "predicted_net_profit": -1401388000,
+      "predicted_roi": -0.5082,
+      "liquidity": 67,
       "rights_level": "낮음",
       "score": 20
     }
@@ -63321,19 +63321,19 @@
   "서울중앙지방법원_2025타경104336_1": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-11-24",
-      "sale_date": "2026-11-24",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 강남구",
       "type": "오피스텔",
       "appraisal": 1320000000,
       "min_bid": 1320000000,
-      "fail_rounds": 0,
+      "fail_rounds": 1,
       "market_price": 1320000000,
       "recommended_bid": 1320000000,
-      "predicted_win_prob": 0.9615,
-      "predicted_ratio_mean": 82.3,
+      "predicted_win_prob": 0.9933,
+      "predicted_ratio_mean": 75.3,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 5.2,
+      "expected_bidders": 4.5,
       "predicted_net_profit": -143796000,
       "predicted_roi": -0.1036,
       "liquidity": 63,
@@ -63344,19 +63344,19 @@
   "서울중앙지방법원_2025타경104355_1": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-11-24",
-      "sale_date": "2026-11-24",
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
       "region": "서울 강남구",
       "type": "아파트",
       "appraisal": 2250000000,
       "min_bid": 2250000000,
-      "fail_rounds": 0,
+      "fail_rounds": 1,
       "market_price": 2250000000,
       "recommended_bid": 2250000000,
-      "predicted_win_prob": 0.5474,
-      "predicted_ratio_mean": 99.2,
+      "predicted_win_prob": 0.8924,
+      "predicted_ratio_mean": 91.3,
       "predicted_ratio_std": 7.0,
-      "expected_bidders": 9.4,
+      "expected_bidders": 8.1,
       "predicted_net_profit": -208576000,
       "predicted_roi": -0.0895,
       "liquidity": 87,
@@ -64057,7 +64057,7 @@
   "평택지원_2026타경50362_1": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-21",
       "region": "경기 평택시",
       "type": "아파트",
@@ -64080,7 +64080,7 @@
   "평택지원_2026타경50372_1": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-21",
       "region": "경기 평택시",
       "type": "아파트",
@@ -64103,7 +64103,7 @@
   "평택지원_2026타경50710_1": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-21",
       "region": "경기 평택시",
       "type": "아파트",
@@ -64126,7 +64126,7 @@
   "평택지원_2026타경50728_1": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-21",
       "region": "경기 평택시",
       "type": "아파트",
@@ -64149,7 +64149,7 @@
   "평택지원_2026타경51663_1": {
     "first_seen": "2026-11-04",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-21",
       "region": "경기 평택시",
       "type": "아파트",
@@ -64846,15 +64846,15 @@
       "appraisal": 746000000,
       "min_bid": 746000000,
       "fail_rounds": 1,
-      "market_price": 746000000,
+      "market_price": 663000000,
       "recommended_bid": 746000000,
-      "predicted_win_prob": 0.9595,
-      "predicted_ratio_mean": 82.5,
+      "predicted_win_prob": 0.9654,
+      "predicted_ratio_mean": 81.8,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 5.4,
-      "predicted_net_profit": -89585173,
-      "predicted_roi": -0.1132,
-      "liquidity": 76,
+      "expected_bidders": 4.9,
+      "predicted_net_profit": -172170173,
+      "predicted_roi": -0.2176,
+      "liquidity": 74,
       "rights_level": "낮음",
       "score": 20
     }
@@ -65766,15 +65766,15 @@
       "appraisal": 528000000,
       "min_bid": 528000000,
       "fail_rounds": 1,
-      "market_price": 528000000,
+      "market_price": 485000000,
       "recommended_bid": 528000000,
-      "predicted_win_prob": 0.9595,
-      "predicted_ratio_mean": 82.5,
+      "predicted_win_prob": 0.9639,
+      "predicted_ratio_mean": 82.0,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 5.4,
-      "predicted_net_profit": -58144000,
-      "predicted_roi": -0.105,
-      "liquidity": 80,
+      "expected_bidders": 5.0,
+      "predicted_net_profit": -100929000,
+      "predicted_roi": -0.1822,
+      "liquidity": 90,
       "rights_level": "낮음",
       "score": 20
     }
@@ -66127,7 +66127,7 @@
   "수원지방법원_2025타경58451_1": {
     "first_seen": "2026-11-07",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-23",
       "region": "경기 용인시",
       "type": "아파트",
@@ -66196,7 +66196,7 @@
   "수원지방법원_2025타경58652_1": {
     "first_seen": "2026-11-07",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-23",
       "region": "경기 수원시",
       "type": "아파트",
@@ -78623,17 +78623,17 @@
       "appraisal": 590000000,
       "min_bid": 590000000,
       "fail_rounds": 0,
-      "market_price": 590000000,
-      "recommended_bid": 590000000,
-      "predicted_win_prob": 0.8467,
-      "predicted_ratio_mean": 89.8,
+      "market_price": 830000000,
+      "recommended_bid": 597375000,
+      "predicted_win_prob": 0.7995,
+      "predicted_ratio_mean": 92.9,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -57214000,
-      "predicted_roi": -0.0936,
-      "liquidity": 80,
+      "expected_bidders": 8.5,
+      "predicted_net_profit": 60728783,
+      "predicted_roi": 0.0981,
+      "liquidity": 87,
       "rights_level": "낮음",
-      "score": 20
+      "score": 73
     }
   },
   "인천지방법원_2025타경512690_1": {
@@ -79260,7 +79260,7 @@
   "수원지방법원_2025타경57528_1": {
     "first_seen": "2026-11-25",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-16",
       "region": "경기 화성시",
       "type": "아파트",
@@ -79283,7 +79283,7 @@
   "수원지방법원_2025타경57744_1": {
     "first_seen": "2026-11-25",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-16",
       "region": "경기 오산시",
       "type": "아파트",
@@ -80187,15 +80187,15 @@
       "appraisal": 740000000,
       "min_bid": 740000000,
       "fail_rounds": 0,
-      "market_price": 740000000,
+      "market_price": 777000000,
       "recommended_bid": 740000000,
-      "predicted_win_prob": 0.8467,
-      "predicted_ratio_mean": 89.8,
+      "predicted_win_prob": 0.8375,
+      "predicted_ratio_mean": 90.2,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -79735333,
-      "predicted_roi": -0.1028,
-      "liquidity": 80,
+      "expected_bidders": 6.5,
+      "predicted_net_profit": -42920333,
+      "predicted_roi": -0.0553,
+      "liquidity": 90,
       "rights_level": "낮음",
       "score": 20
     }
@@ -80785,15 +80785,15 @@
       "appraisal": 3950000000,
       "min_bid": 3950000000,
       "fail_rounds": 0,
-      "market_price": 3950000000,
+      "market_price": 4012800000,
       "recommended_bid": 3950000000,
-      "predicted_win_prob": 0.8467,
-      "predicted_ratio_mean": 89.8,
+      "predicted_win_prob": 0.8438,
+      "predicted_ratio_mean": 89.9,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -370802000,
-      "predicted_roi": -0.0904,
-      "liquidity": 76,
+      "expected_bidders": 6.4,
+      "predicted_net_profit": -308316000,
+      "predicted_roi": -0.0752,
+      "liquidity": 71,
       "rights_level": "낮음",
       "score": 20
     }
@@ -81268,17 +81268,17 @@
       "appraisal": 548000000,
       "min_bid": 548000000,
       "fail_rounds": 0,
-      "market_price": 548000000,
-      "recommended_bid": 548000000,
-      "predicted_win_prob": 0.8467,
-      "predicted_ratio_mean": 89.8,
+      "market_price": 777000000,
+      "recommended_bid": 555306666,
+      "predicted_win_prob": 0.7994,
+      "predicted_ratio_mean": 92.9,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -59424000,
-      "predicted_roi": -0.1035,
-      "liquidity": 80,
+      "expected_bidders": 8.5,
+      "predicted_net_profit": 56280734,
+      "predicted_roi": 0.0968,
+      "liquidity": 90,
       "rights_level": "낮음",
-      "score": 20
+      "score": 75
     }
   },
   "인천지방법원_2025타경1711_1": {
@@ -81422,7 +81422,7 @@
   "수원지방법원_2026타경75_1": {
     "first_seen": "2026-12-01",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 화성시",
       "type": "아파트",
@@ -81445,7 +81445,7 @@
   "수원지방법원_2026타경51042_1": {
     "first_seen": "2026-12-01",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 수원시",
       "type": "아파트",
@@ -81567,17 +81567,17 @@
       "appraisal": 542000000,
       "min_bid": 542000000,
       "fail_rounds": 0,
-      "market_price": 672000000,
+      "market_price": 542000000,
       "recommended_bid": 542000000,
-      "predicted_win_prob": 0.7998,
-      "predicted_ratio_mean": 91.6,
+      "predicted_win_prob": 0.8467,
+      "predicted_ratio_mean": 89.8,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 7.6,
-      "predicted_net_profit": 27370320,
-      "predicted_roi": 0.0487,
-      "liquidity": 68,
+      "expected_bidders": 6.3,
+      "predicted_net_profit": -53702000,
+      "predicted_roi": -0.0955,
+      "liquidity": 80,
       "rights_level": "낮음",
-      "score": 58
+      "score": 20
     }
   },
   "인천지방법원_2025타경507316_1": {
@@ -81613,17 +81613,17 @@
       "appraisal": 1190000000,
       "min_bid": 1190000000,
       "fail_rounds": 0,
-      "market_price": 1190000000,
+      "market_price": 1372800000,
       "recommended_bid": 1190000000,
-      "predicted_win_prob": 0.8467,
-      "predicted_ratio_mean": 89.8,
+      "predicted_win_prob": 0.8176,
+      "predicted_ratio_mean": 90.9,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -146360000,
-      "predicted_roi": -0.1155,
-      "liquidity": 76,
+      "expected_bidders": 7.1,
+      "predicted_net_profit": 13728840,
+      "predicted_roi": 0.0108,
+      "liquidity": 63,
       "rights_level": "낮음",
-      "score": 20
+      "score": 50
     }
   },
   "서울남부지방법원_2026타경3959_1": {
@@ -81644,7 +81644,7 @@
       "expected_bidders": 6.4,
       "predicted_net_profit": -105816000,
       "predicted_roi": -0.0662,
-      "liquidity": 73,
+      "liquidity": 84,
       "rights_level": "낮음",
       "score": 20
     }
@@ -81728,15 +81728,15 @@
       "appraisal": 1320000000,
       "min_bid": 1320000000,
       "fail_rounds": 0,
-      "market_price": 1275000000,
+      "market_price": 1337500000,
       "recommended_bid": 1320000000,
-      "predicted_win_prob": 0.8527,
-      "predicted_ratio_mean": 89.5,
+      "predicted_win_prob": 0.8443,
+      "predicted_ratio_mean": 89.9,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.1,
-      "predicted_net_profit": -196863000,
-      "predicted_roi": -0.141,
-      "liquidity": 63,
+      "expected_bidders": 6.3,
+      "predicted_net_profit": -134675500,
+      "predicted_roi": -0.0965,
+      "liquidity": 66,
       "rights_level": "낮음",
       "score": 20
     }
@@ -81889,15 +81889,15 @@
       "appraisal": 714000000,
       "min_bid": 714000000,
       "fail_rounds": 0,
-      "market_price": 667500000,
+      "market_price": 665000000,
       "recommended_bid": 714000000,
-      "predicted_win_prob": 0.858,
+      "predicted_win_prob": 0.8586,
       "predicted_ratio_mean": 89.3,
       "predicted_ratio_std": 10.0,
       "expected_bidders": 5.9,
-      "predicted_net_profit": -122656540,
-      "predicted_roi": -0.164,
-      "liquidity": 75,
+      "predicted_net_profit": -125144040,
+      "predicted_roi": -0.1673,
+      "liquidity": 90,
       "rights_level": "낮음",
       "score": 20
     }
@@ -81935,15 +81935,15 @@
       "appraisal": 725000000,
       "min_bid": 725000000,
       "fail_rounds": 0,
-      "market_price": 725000000,
+      "market_price": 807500000,
       "recommended_bid": 725000000,
-      "predicted_win_prob": 0.8472,
-      "predicted_ratio_mean": 90.8,
+      "predicted_win_prob": 0.8236,
+      "predicted_ratio_mean": 91.6,
       "predicted_ratio_std": 9.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -82367833,
-      "predicted_roi": -0.1078,
-      "liquidity": 76,
+      "expected_bidders": 6.9,
+      "predicted_net_profit": -280333,
+      "predicted_roi": -0.0004,
+      "liquidity": 66,
       "rights_level": "낮음",
       "score": 20
     }
@@ -81958,15 +81958,15 @@
       "appraisal": 380000000,
       "min_bid": 380000000,
       "fail_rounds": 0,
-      "market_price": 380000000,
+      "market_price": 353000000,
       "recommended_bid": 380000000,
-      "predicted_win_prob": 0.8472,
-      "predicted_ratio_mean": 90.8,
+      "predicted_win_prob": 0.8609,
+      "predicted_ratio_mean": 90.2,
       "predicted_ratio_std": 9.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -48204000,
-      "predicted_roi": -0.1193,
-      "liquidity": 80,
+      "expected_bidders": 5.9,
+      "predicted_net_profit": -75069000,
+      "predicted_roi": -0.1858,
+      "liquidity": 68,
       "rights_level": "낮음",
       "score": 20
     }
@@ -81974,7 +81974,7 @@
   "평택지원_2024타경50293_1": {
     "first_seen": "2026-12-03",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 평택시",
       "type": "아파트",
@@ -81997,7 +81997,7 @@
   "안양지원_2025타경101554_1": {
     "first_seen": "2026-12-03",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 군포시",
       "type": "아파트",
@@ -82020,7 +82020,7 @@
   "안양지원_2025타경101717_1": {
     "first_seen": "2026-12-03",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 안양시",
       "type": "오피스텔",
@@ -82043,7 +82043,7 @@
   "안양지원_2025타경101721_1": {
     "first_seen": "2026-12-03",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 안양시",
       "type": "아파트",
@@ -82066,7 +82066,7 @@
   "안양지원_2026타경11_1": {
     "first_seen": "2026-12-03",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 안양시",
       "type": "아파트",
@@ -82089,21 +82089,21 @@
   "안양지원_2026타경100005_1": {
     "first_seen": "2026-12-03",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 군포시",
       "type": "아파트",
       "appraisal": 523000000,
       "min_bid": 523000000,
       "fail_rounds": 0,
-      "market_price": 549600000,
+      "market_price": 547200000,
       "recommended_bid": 523000000,
-      "predicted_win_prob": 0.8374,
-      "predicted_ratio_mean": 90.2,
+      "predicted_win_prob": 0.8382,
+      "predicted_ratio_mean": 90.1,
       "predicted_ratio_std": 10.0,
       "expected_bidders": 6.5,
-      "predicted_net_profit": -29339000,
-      "predicted_roi": -0.0537,
+      "predicted_net_profit": -31727000,
+      "predicted_roi": -0.058,
       "liquidity": 90,
       "rights_level": "낮음",
       "score": 20
@@ -82112,7 +82112,7 @@
   "안양지원_2026타경100008_1": {
     "first_seen": "2026-12-03",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 군포시",
       "type": "오피스텔",
@@ -82135,7 +82135,7 @@
   "안양지원_2026타경100030_1": {
     "first_seen": "2026-12-03",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 안양시",
       "type": "아파트",
@@ -82158,7 +82158,7 @@
   "안양지원_2026타경100039_1": {
     "first_seen": "2026-12-03",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 군포시",
       "type": "아파트",
@@ -82188,17 +82188,17 @@
       "appraisal": 550000000,
       "min_bid": 550000000,
       "fail_rounds": 0,
-      "market_price": 835000000,
-      "recommended_bid": 574979166,
-      "predicted_win_prob": 0.863,
-      "predicted_ratio_mean": 94.7,
+      "market_price": 795000000,
+      "recommended_bid": 566041666,
+      "predicted_win_prob": 0.8351,
+      "predicted_ratio_mean": 94.1,
       "predicted_ratio_std": 9.0,
-      "expected_bidders": 9.1,
-      "predicted_net_profit": 70491876,
-      "predicted_roi": 0.1182,
-      "liquidity": 80,
+      "expected_bidders": 8.7,
+      "predicted_net_profit": 60183990,
+      "predicted_roi": 0.1025,
+      "liquidity": 90,
       "rights_level": "낮음",
-      "score": 71
+      "score": 76
     }
   },
   "평택지원_2025타경41777_1": {
@@ -82227,7 +82227,7 @@
   "수원지방법원_2025타경56369_1": {
     "first_seen": "2026-12-04",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-18",
       "region": "경기 화성시",
       "type": "오피스텔",
@@ -82372,15 +82372,15 @@
       "appraisal": 2240000000,
       "min_bid": 2240000000,
       "fail_rounds": 0,
-      "market_price": 2240000000,
+      "market_price": 1996800000,
       "recommended_bid": 2240000000,
-      "predicted_win_prob": 0.8467,
-      "predicted_ratio_mean": 89.8,
+      "predicted_win_prob": 0.8653,
+      "predicted_ratio_mean": 89.0,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -240696000,
-      "predicted_roi": -0.1022,
-      "liquidity": 72,
+      "expected_bidders": 5.7,
+      "predicted_net_profit": -482680000,
+      "predicted_roi": -0.205,
+      "liquidity": 60,
       "rights_level": "낮음",
       "score": 20
     }
@@ -82648,15 +82648,15 @@
       "appraisal": 381000000,
       "min_bid": 381000000,
       "fail_rounds": 0,
-      "market_price": 381000000,
+      "market_price": 375000000,
       "recommended_bid": 381000000,
-      "predicted_win_prob": 0.8467,
-      "predicted_ratio_mean": 89.8,
+      "predicted_win_prob": 0.8495,
+      "predicted_ratio_mean": 89.7,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -58070000,
-      "predicted_roi": -0.14,
-      "liquidity": 76,
+      "expected_bidders": 6.2,
+      "predicted_net_profit": -64040000,
+      "predicted_roi": -0.1544,
+      "liquidity": 63,
       "rights_level": "낮음",
       "score": 20
     }
@@ -82779,7 +82779,7 @@
   "수원지방법원_2025타경57224_1": {
     "first_seen": "2026-12-04",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-21",
       "region": "경기 화성시",
       "type": "아파트",
@@ -82825,7 +82825,7 @@
   "수원지방법원_2025타경57633_1": {
     "first_seen": "2026-12-04",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-18",
       "region": "경기 용인시",
       "type": "아파트",
@@ -82871,7 +82871,7 @@
   "수원지방법원_2025타경58501_1": {
     "first_seen": "2026-12-04",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-18",
       "region": "경기 화성시",
       "type": "아파트",
@@ -82894,7 +82894,7 @@
   "수원지방법원_2026타경50768_1": {
     "first_seen": "2026-12-04",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-22",
       "region": "경기 화성시",
       "type": "아파트",
@@ -82940,7 +82940,7 @@
   "평택지원_2025타경910_1": {
     "first_seen": "2026-12-04",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-21",
       "region": "경기 평택시",
       "type": "오피스텔",
@@ -82993,14 +82993,14 @@
       "appraisal": 467000000,
       "min_bid": 467000000,
       "fail_rounds": 0,
-      "market_price": 473000000,
+      "market_price": 471500000,
       "recommended_bid": 467000000,
-      "predicted_win_prob": 0.8443,
+      "predicted_win_prob": 0.8449,
       "predicted_ratio_mean": 89.9,
       "predicted_ratio_std": 10.0,
       "expected_bidders": 6.3,
-      "predicted_net_profit": -46164000,
-      "predicted_roi": -0.0942,
+      "predicted_net_profit": -47656500,
+      "predicted_roi": -0.0972,
       "liquidity": 90,
       "rights_level": "낮음",
       "score": 20
@@ -83085,15 +83085,15 @@
       "appraisal": 380000000,
       "min_bid": 380000000,
       "fail_rounds": 0,
-      "market_price": 380000000,
+      "market_price": 368500000,
       "recommended_bid": 380000000,
-      "predicted_win_prob": 0.8467,
-      "predicted_ratio_mean": 89.8,
+      "predicted_win_prob": 0.852,
+      "predicted_ratio_mean": 89.5,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -48370000,
-      "predicted_roi": -0.1197,
-      "liquidity": 80,
+      "expected_bidders": 6.1,
+      "predicted_net_profit": -59812500,
+      "predicted_roi": -0.148,
+      "liquidity": 70,
       "rights_level": "낮음",
       "score": 20
     }
@@ -83200,15 +83200,15 @@
       "appraisal": 369000000,
       "min_bid": 369000000,
       "fail_rounds": 0,
-      "market_price": 388080000,
+      "market_price": 358080000,
       "recommended_bid": 369000000,
-      "predicted_win_prob": 0.8372,
-      "predicted_ratio_mean": 90.2,
+      "predicted_win_prob": 0.8519,
+      "predicted_ratio_mean": 89.6,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.5,
-      "predicted_net_profit": -28663400,
-      "predicted_roi": -0.0729,
-      "liquidity": 70,
+      "expected_bidders": 6.1,
+      "predicted_net_profit": -58513400,
+      "predicted_roi": -0.1489,
+      "liquidity": 90,
       "rights_level": "낮음",
       "score": 20
     }
@@ -83377,7 +83377,7 @@
   "수원지방법원_2025타경1926_1": {
     "first_seen": "2026-12-08",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-23",
       "region": "경기 화성시",
       "type": "아파트",
@@ -83400,7 +83400,7 @@
   "수원지방법원_2025타경1974_1": {
     "first_seen": "2026-12-08",
     "last": {
-      "snapshot_date": "2026-12-14",
+      "snapshot_date": "2026-12-16",
       "sale_date": "2026-12-23",
       "region": "경기 수원시",
       "type": "오피스텔",
@@ -83553,7 +83553,7 @@
       "expected_bidders": 6.2,
       "predicted_net_profit": -61806000,
       "predicted_roi": -0.1192,
-      "liquidity": 72,
+      "liquidity": 90,
       "rights_level": "낮음",
       "score": 20
     }
@@ -83637,15 +83637,15 @@
       "appraisal": 465000000,
       "min_bid": 465000000,
       "fail_rounds": 0,
-      "market_price": 465000000,
+      "market_price": 433000000,
       "recommended_bid": 465000000,
-      "predicted_win_prob": 0.8467,
-      "predicted_ratio_mean": 89.8,
+      "predicted_win_prob": 0.8586,
+      "predicted_ratio_mean": 89.3,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -64866000,
-      "predicted_roi": -0.1295,
-      "liquidity": 76,
+      "expected_bidders": 5.9,
+      "predicted_net_profit": -96706000,
+      "predicted_roi": -0.193,
+      "liquidity": 74,
       "rights_level": "낮음",
       "score": 20
     }
@@ -83660,15 +83660,15 @@
       "appraisal": 339000000,
       "min_bid": 339000000,
       "fail_rounds": 0,
-      "market_price": 348000000,
+      "market_price": 337500000,
       "recommended_bid": 339000000,
-      "predicted_win_prob": 0.8419,
-      "predicted_ratio_mean": 90.0,
+      "predicted_win_prob": 0.8474,
+      "predicted_ratio_mean": 89.7,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.4,
-      "predicted_net_profit": -31661000,
-      "predicted_roi": -0.0885,
-      "liquidity": 82,
+      "expected_bidders": 6.2,
+      "predicted_net_profit": -42108500,
+      "predicted_roi": -0.1177,
+      "liquidity": 90,
       "rights_level": "낮음",
       "score": 20
     }
@@ -83683,15 +83683,15 @@
       "appraisal": 355000000,
       "min_bid": 355000000,
       "fail_rounds": 1,
-      "market_price": 348000000,
+      "market_price": 337500000,
       "recommended_bid": 355000000,
-      "predicted_win_prob": 0.9606,
-      "predicted_ratio_mean": 82.4,
+      "predicted_win_prob": 0.9622,
+      "predicted_ratio_mean": 82.2,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 5.3,
-      "predicted_net_profit": -48663000,
-      "predicted_roi": -0.1302,
-      "liquidity": 82,
+      "expected_bidders": 5.2,
+      "predicted_net_profit": -59110500,
+      "predicted_roi": -0.1581,
+      "liquidity": 90,
       "rights_level": "낮음",
       "score": 20
     }
@@ -83913,15 +83913,15 @@
       "appraisal": 366000000,
       "min_bid": 366000000,
       "fail_rounds": 1,
-      "market_price": 366000000,
+      "market_price": 316800000,
       "recommended_bid": 366000000,
-      "predicted_win_prob": 0.9595,
-      "predicted_ratio_mean": 82.5,
+      "predicted_win_prob": 0.9666,
+      "predicted_ratio_mean": 81.7,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 5.4,
-      "predicted_net_profit": -54090000,
-      "predicted_roi": -0.1364,
-      "liquidity": 76,
+      "expected_bidders": 4.8,
+      "predicted_net_profit": -103044000,
+      "predicted_roi": -0.2598,
+      "liquidity": 63,
       "rights_level": "낮음",
       "score": 20
     }
@@ -83936,15 +83936,15 @@
       "appraisal": 832000000,
       "min_bid": 832000000,
       "fail_rounds": 0,
-      "market_price": 832000000,
+      "market_price": 859200000,
       "recommended_bid": 832000000,
-      "predicted_win_prob": 0.8467,
-      "predicted_ratio_mean": 89.8,
+      "predicted_win_prob": 0.8407,
+      "predicted_ratio_mean": 90.0,
       "predicted_ratio_std": 10.0,
-      "expected_bidders": 6.3,
-      "predicted_net_profit": -110989093,
-      "predicted_roi": -0.1242,
-      "liquidity": 76,
+      "expected_bidders": 6.4,
+      "predicted_net_profit": -83925093,
+      "predicted_roi": -0.0939,
+      "liquidity": 68,
       "rights_level": "낮음",
       "score": 20
     }
@@ -84198,6 +84198,650 @@
       "predicted_net_profit": -357085340,
       "predicted_roi": -0.0938,
       "liquidity": 50,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "남양주지원_2025타경645_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2026-12-23",
+      "region": "경기 남양주시",
+      "type": "오피스텔",
+      "appraisal": 1817000000,
+      "min_bid": 305383000,
+      "fail_rounds": 6,
+      "market_price": 1817000000,
+      "recommended_bid": 879600341,
+      "predicted_win_prob": 0.8415,
+      "predicted_ratio_mean": 36.4,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 1.0,
+      "predicted_net_profit": 288499055,
+      "predicted_roi": 0.3146,
+      "liquidity": 50,
+      "rights_level": "낮음",
+      "score": 67
+    }
+  },
+  "남양주지원_2025타경1051_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2026-12-22",
+      "region": "경기 남양주시",
+      "type": "오피스텔",
+      "appraisal": 350000000,
+      "min_bid": 84035000,
+      "fail_rounds": 5,
+      "market_price": 350000000,
+      "recommended_bid": 187972166,
+      "predicted_win_prob": 0.8193,
+      "predicted_ratio_mean": 42.8,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 1.3,
+      "predicted_net_profit": 47733441,
+      "predicted_roi": 0.2387,
+      "liquidity": 54,
+      "rights_level": "낮음",
+      "score": 64
+    }
+  },
+  "성남지원_2026타경50378_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "경기 성남시",
+      "type": "오피스텔",
+      "appraisal": 418000000,
+      "min_bid": 418000000,
+      "fail_rounds": 0,
+      "market_price": 615000000,
+      "recommended_bid": 418000000,
+      "predicted_win_prob": 0.9583,
+      "predicted_ratio_mean": 79.2,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 5.9,
+      "predicted_net_profit": 52708140,
+      "predicted_roi": 0.1205,
+      "liquidity": 53,
+      "rights_level": "낮음",
+      "score": 57
+    }
+  },
+  "서울동부지방법원_2026타경50395_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "서울 광진구",
+      "type": "오피스텔",
+      "appraisal": 320000000,
+      "min_bid": 320000000,
+      "fail_rounds": 0,
+      "market_price": 464630400,
+      "recommended_bid": 320000000,
+      "predicted_win_prob": 0.959,
+      "predicted_ratio_mean": 79.1,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 5.8,
+      "predicted_net_profit": 38938904,
+      "predicted_roi": 0.1168,
+      "liquidity": 49,
+      "rights_level": "낮음",
+      "score": 54
+    }
+  },
+  "서울중앙지방법원_2025타경2669_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-06",
+      "region": "서울 강남구",
+      "type": "오피스텔",
+      "appraisal": 1010000000,
+      "min_bid": 1010000000,
+      "fail_rounds": 0,
+      "market_price": 1010000000,
+      "recommended_bid": 1010000000,
+      "predicted_win_prob": 0.9615,
+      "predicted_ratio_mean": 82.3,
+      "predicted_ratio_std": 10.0,
+      "expected_bidders": 5.2,
+      "predicted_net_profit": -126750000,
+      "predicted_roi": -0.1176,
+      "liquidity": 59,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울중앙지방법원_2025타경3761_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
+      "region": "서울 동작구",
+      "type": "아파트",
+      "appraisal": 1590000000,
+      "min_bid": 1590000000,
+      "fail_rounds": 0,
+      "market_price": 1237500000,
+      "recommended_bid": 1590000000,
+      "predicted_win_prob": 0.8829,
+      "predicted_ratio_mean": 88.1,
+      "predicted_ratio_std": 10.0,
+      "expected_bidders": 5.1,
+      "predicted_net_profit": -513957500,
+      "predicted_roi": -0.3092,
+      "liquidity": 81,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울중앙지방법원_2025타경3907_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
+      "region": "서울 중구",
+      "type": "오피스텔",
+      "appraisal": 572000000,
+      "min_bid": 572000000,
+      "fail_rounds": 0,
+      "market_price": 572000000,
+      "recommended_bid": 572000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -44052000,
+      "predicted_roi": -0.0758,
+      "liquidity": 54,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울중앙지방법원_2025타경102177_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-06",
+      "region": "서울 관악구",
+      "type": "아파트",
+      "appraisal": 594100000,
+      "min_bid": 594100000,
+      "fail_rounds": 0,
+      "market_price": 594100000,
+      "recommended_bid": 594100000,
+      "predicted_win_prob": 0.8467,
+      "predicted_ratio_mean": 89.8,
+      "predicted_ratio_std": 10.0,
+      "expected_bidders": 6.3,
+      "predicted_net_profit": -62230600,
+      "predicted_roi": -0.1003,
+      "liquidity": 80,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울중앙지방법원_2025타경102181_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-06",
+      "region": "서울 관악구",
+      "type": "오피스텔",
+      "appraisal": 2488883000,
+      "min_bid": 2488883000,
+      "fail_rounds": 0,
+      "market_price": 183000000,
+      "recommended_bid": 2488883000,
+      "predicted_win_prob": 0.9811,
+      "predicted_ratio_mean": 75.1,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 2.9,
+      "predicted_net_profit": -2519675289,
+      "predicted_roi": -0.9789,
+      "liquidity": 43,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울중앙지방법원_2026타경100017_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-05",
+      "region": "서울 서초구",
+      "type": "오피스텔",
+      "appraisal": 557000000,
+      "min_bid": 557000000,
+      "fail_rounds": 0,
+      "market_price": 557000000,
+      "recommended_bid": 557000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -55452000,
+      "predicted_roi": -0.0959,
+      "liquidity": 58,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울중앙지방법원_2026타경100058_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-06",
+      "region": "서울 관악구",
+      "type": "오피스텔",
+      "appraisal": 416000000,
+      "min_bid": 416000000,
+      "fail_rounds": 0,
+      "market_price": 416000000,
+      "recommended_bid": 416000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -36336000,
+      "predicted_roi": -0.0853,
+      "liquidity": 54,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울중앙지방법원_2026타경100058_2": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-06",
+      "region": "서울 관악구",
+      "type": "오피스텔",
+      "appraisal": 416000000,
+      "min_bid": 416000000,
+      "fail_rounds": 0,
+      "market_price": 416000000,
+      "recommended_bid": 416000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -36336000,
+      "predicted_roi": -0.0853,
+      "liquidity": 54,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울중앙지방법원_2026타경100441_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-06",
+      "region": "서울 동작구",
+      "type": "오피스텔",
+      "appraisal": 602000000,
+      "min_bid": 602000000,
+      "fail_rounds": 0,
+      "market_price": 602000000,
+      "recommended_bid": 602000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -64602293,
+      "predicted_roi": -0.1025,
+      "liquidity": 58,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울동부지방법원_2025타경52377_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "서울 광진구",
+      "type": "오피스텔",
+      "appraisal": 334000000,
+      "min_bid": 334000000,
+      "fail_rounds": 0,
+      "market_price": 334000000,
+      "recommended_bid": 334000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -32880000,
+      "predicted_roi": -0.0952,
+      "liquidity": 54,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울동부지방법원_2025타경52455_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "서울 강동구",
+      "type": "아파트",
+      "appraisal": 1920000000,
+      "min_bid": 1920000000,
+      "fail_rounds": 0,
+      "market_price": 2080000000,
+      "recommended_bid": 1920000000,
+      "predicted_win_prob": 0.8313,
+      "predicted_ratio_mean": 90.4,
+      "predicted_ratio_std": 10.0,
+      "expected_bidders": 6.7,
+      "predicted_net_profit": -33054000,
+      "predicted_roi": -0.0165,
+      "liquidity": 73,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울동부지방법원_2026타경38_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "서울 송파구",
+      "type": "아파트",
+      "appraisal": 607350000,
+      "min_bid": 607350000,
+      "fail_rounds": 0,
+      "market_price": 607350000,
+      "recommended_bid": 607350000,
+      "predicted_win_prob": 0.8467,
+      "predicted_ratio_mean": 89.8,
+      "predicted_ratio_std": 10.0,
+      "expected_bidders": 6.3,
+      "predicted_net_profit": -58024462,
+      "predicted_roi": -0.0923,
+      "liquidity": 80,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울동부지방법원_2026타경75_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "서울 광진구",
+      "type": "아파트",
+      "appraisal": 1200000000,
+      "min_bid": 1200000000,
+      "fail_rounds": 0,
+      "market_price": 1200000000,
+      "recommended_bid": 1200000000,
+      "predicted_win_prob": 0.8467,
+      "predicted_ratio_mean": 89.8,
+      "predicted_ratio_std": 10.0,
+      "expected_bidders": 6.3,
+      "predicted_net_profit": -141036000,
+      "predicted_roi": -0.1109,
+      "liquidity": 76,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울동부지방법원_2026타경105_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "서울 송파구",
+      "type": "오피스텔",
+      "appraisal": 756000000,
+      "min_bid": 756000000,
+      "fail_rounds": 0,
+      "market_price": 756000000,
+      "recommended_bid": 756000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -73262640,
+      "predicted_roi": -0.0934,
+      "liquidity": 58,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울동부지방법원_2026타경50317_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "서울 송파구",
+      "type": "아파트",
+      "appraisal": 1400000000,
+      "min_bid": 1400000000,
+      "fail_rounds": 0,
+      "market_price": 1400000000,
+      "recommended_bid": 1400000000,
+      "predicted_win_prob": 0.8467,
+      "predicted_ratio_mean": 89.8,
+      "predicted_ratio_std": 10.0,
+      "expected_bidders": 6.3,
+      "predicted_net_profit": -136548000,
+      "predicted_roi": -0.0938,
+      "liquidity": 76,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울동부지방법원_2026타경50375_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "서울 강동구",
+      "type": "아파트",
+      "appraisal": 1560000000,
+      "min_bid": 1560000000,
+      "fail_rounds": 0,
+      "market_price": 1560000000,
+      "recommended_bid": 1560000000,
+      "predicted_win_prob": 0.8467,
+      "predicted_ratio_mean": 89.8,
+      "predicted_ratio_std": 10.0,
+      "expected_bidders": 6.3,
+      "predicted_net_profit": -160482000,
+      "predicted_roi": -0.0984,
+      "liquidity": 76,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울동부지방법원_2026타경50488_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "서울 광진구",
+      "type": "오피스텔",
+      "appraisal": 334000000,
+      "min_bid": 334000000,
+      "fail_rounds": 0,
+      "market_price": 300000000,
+      "recommended_bid": 334000000,
+      "predicted_win_prob": 0.9757,
+      "predicted_ratio_mean": 76.3,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 3.8,
+      "predicted_net_profit": -65894000,
+      "predicted_roi": -0.1913,
+      "liquidity": 54,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울동부지방법원_2026타경50552_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "서울 성동구",
+      "type": "오피스텔",
+      "appraisal": 2961850900,
+      "min_bid": 2961850900,
+      "fail_rounds": 0,
+      "market_price": 229000000,
+      "recommended_bid": 2961850900,
+      "predicted_win_prob": 0.9811,
+      "predicted_ratio_mean": 75.1,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 2.9,
+      "predicted_net_profit": -2986129525,
+      "predicted_roi": -0.975,
+      "liquidity": 45,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "서울동부지방법원_2026타경50562_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "서울 강동구",
+      "type": "오피스텔",
+      "appraisal": 351000000,
+      "min_bid": 351000000,
+      "fail_rounds": 0,
+      "market_price": 351000000,
+      "recommended_bid": 351000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -40346000,
+      "predicted_roi": -0.1094,
+      "liquidity": 58,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "성남지원_2025타경5300_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "경기 성남시",
+      "type": "오피스텔",
+      "appraisal": 681000000,
+      "min_bid": 681000000,
+      "fail_rounds": 0,
+      "market_price": 681000000,
+      "recommended_bid": 681000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -76981140,
+      "predicted_roi": -0.1073,
+      "liquidity": 54,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "성남지원_2025타경5300_2": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "경기 성남시",
+      "type": "오피스텔",
+      "appraisal": 681000000,
+      "min_bid": 681000000,
+      "fail_rounds": 0,
+      "market_price": 681000000,
+      "recommended_bid": 681000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -76981140,
+      "predicted_roi": -0.1073,
+      "liquidity": 54,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "성남지원_2025타경53728_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "경기 하남시",
+      "type": "오피스텔",
+      "appraisal": 385000000,
+      "min_bid": 385000000,
+      "fail_rounds": 0,
+      "market_price": 385000000,
+      "recommended_bid": 385000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -41288000,
+      "predicted_roi": -0.1028,
+      "liquidity": 58,
+      "rights_level": "보통",
+      "score": 20
+    }
+  },
+  "성남지원_2026타경50242_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2027-01-04",
+      "region": "경기 하남시",
+      "type": "오피스텔",
+      "appraisal": 490000000,
+      "min_bid": 490000000,
+      "fail_rounds": 0,
+      "market_price": 490000000,
+      "recommended_bid": 490000000,
+      "predicted_win_prob": 0.9731,
+      "predicted_ratio_mean": 76.9,
+      "predicted_ratio_std": 12.0,
+      "expected_bidders": 4.2,
+      "predicted_net_profit": -47530000,
+      "predicted_roi": -0.0937,
+      "liquidity": 58,
+      "rights_level": "낮음",
+      "score": 20
+    }
+  },
+  "남양주지원_2025타경423_1": {
+    "first_seen": "2026-12-16",
+    "last": {
+      "snapshot_date": "2026-12-16",
+      "sale_date": "2026-12-22",
+      "region": "경기 남양주시",
+      "type": "아파트",
+      "appraisal": 578000000,
+      "min_bid": 578000000,
+      "fail_rounds": 3,
+      "market_price": 578000000,
+      "recommended_bid": 578000000,
+      "predicted_win_prob": 0.9993,
+      "predicted_ratio_mean": 68.1,
+      "predicted_ratio_std": 10.0,
+      "expected_bidders": 3.6,
+      "predicted_net_profit": -57840000,
+      "predicted_roi": -0.0963,
+      "liquidity": 80,
       "rights_level": "낮음",
       "score": 20
     }
