@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:18:06.495742+09:00",
+  "generated_at": "2026-12-26T10:05:13.383484+09:00",
   "how_to_use": "이 파일을 업로드해 예측 오차 기반으로 baselines/assumptions 튜닝을 요청하세요.",
   "assumptions_snapshot": {
     "target_profit_rate": 0.15,
